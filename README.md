@@ -103,7 +103,7 @@ Each employee has the following fields:
 
 ### 1. Clone the repository
 - git clone <repository-url>
-- cd xyz_company
+- cd employee-management-api 
 
 ### 2. Create and activate virtual environment
 - python -m venv venv
